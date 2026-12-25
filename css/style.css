@@ -1,0 +1,42 @@
+:root {
+    --background: #0B0B0F;  /* Main dark background */
+    --card-bg: #191923;      /* Cards and section backgrounds */
+    --primary: #2563EB;      /* Main blue accent */
+    --accent: #60A5FA;       /* Highlight blue */
+    --text: #F8FAFC;         /* Main text and headings */
+    --muted: #A1A1AA;        /* Paragraph text */
+    --border: #30303D;       /* Borders and dividers */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+nav, button {
+    font-family: 'Poppins', sans-serif;
+}
+
+button {
+    font-weight: 500;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
