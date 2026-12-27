@@ -108,6 +108,13 @@ main .home .hero-image img {
     }
 }
 
+@media screen and (max-width: 875px) {
+   main .home .hero-content .intro {
+        font-size: 12.5px;
+        margin-bottom: 15px;
+    }
+} 
+
 /* Tablets */
 @media screen and (max-width: 768px) {
     main .home {
@@ -124,7 +131,7 @@ main .home .hero-image img {
     }
 
     main .home .hero-content p {
-        font-size: 15px;
+        font-size: 16px;
     }
 
     main .home .hero-image {
@@ -135,13 +142,7 @@ main .home .hero-image img {
         height: 480px;
     }
 }
-
-@media screen and (max-width: 875px) {
-   main .home .hero-content .intro {
-        font-size: 12.5px;
-        margin-bottom: 15px;
-    }
-}    
+   
 
 /* Mobile Phones */
 @media screen and (max-width: 744px) {
