@@ -9,8 +9,10 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
         rel="stylesheet">
+
     <link rel="stylesheet" href="/css/style.css">
     <link rel="stylesheet" href="/css/header.css">
+    <link rel="stylesheet" href="/css/home.css">
     <title>Profile Page</title>
 </head>
 
@@ -18,7 +20,7 @@
 
     <header>
         <nav>
-            <a href="#" class="logo">Emmanuella</a>
+            <a href="#home" class="logo">Emmanuella.</a>
 
             <details class="mobile-menu">
                 <summary aria-label="Toggle navigation menu">
@@ -28,7 +30,6 @@
                 </summary>
 
                 <ul class="nav-links">
-                    <li><a href="#home">Home</a></li>
                     <li><a href="#about">About</a></li>
                     <li><a href="#skills">Skills</a></li>
                     <li><a href="#projects">Projects</a></li>
@@ -38,7 +39,6 @@
 
             <!-- Desktop Navigation -->
             <ul class="desktop-links">
-                <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
@@ -47,8 +47,37 @@
         </nav>
     </header>
 
+    <main>
 
-    
+        <!-- Hero Section -->
+        <section id="home" class="home">
+
+            <div class="hero-content">
+                <p class="intro">
+                    HELLO, WELCOME TO MY WEBSITE
+                </p>
+
+                <h1>
+                    I'm <span>Emmanuella Tamaratarimobo Woniowei</span>
+                </h1>
+
+                <h2>
+                    Web Developer
+                </h2>
+
+                <p>
+                   I am passionate about technology, creativity and building beautiful, user-friendly websites. I enjoy learning new skills, exploring innovative ideas and turning concepts into reality through design and code. I am constantly looking for opportunities to improve my knowledge, challenge myself and grow as a web developer. My goal is to create meaningful digital experiences that are visually appealing, accessible and easy to use.
+                </p>
+
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+
+            <div class="hero-image">
+                <img src="/assets/profile_pic.jpeg" alt="A Portrait of me">
+            </div>
+        </section>
+    </main>
+
 </body>
 
 </html>
