@@ -4,9 +4,8 @@ main .home {
     align-items: center;
     justify-content: space-between;
     gap: 50px;
-    padding: 90px 60px;
+    padding: 90px 100px;
     min-height: 550px;
-    /* max-width: 1400px; */
     margin: 0 auto;
 }
 

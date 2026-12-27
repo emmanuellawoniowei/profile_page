@@ -1,0 +1,124 @@
+main .about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 100px;
+}
+
+main .about h3 {
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 7px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+main .about h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 10px;
+}
+
+main .about h1 span {
+    color: var(--accent);
+}
+
+main .about p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+main .about .btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 16px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main .about .btn:hover {
+    background-color: var(--accent);
+    color: var(--background);
+}
+
+/* LARGE TABLETS AND SMALL LAPTOPS */
+@media screen and (max-width: 1024px) {
+    main .about {
+        padding: 70px 60px;
+    }
+
+    main .about p {
+        font-size: 16px;
+    }
+}
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+    main .about {
+        padding: 60px 40px;
+    }
+
+    main .about h3 {
+        font-size: 14px;
+        letter-spacing: 4px;
+    }
+
+    main .about h1 {
+        font-size: 32px;
+    }
+
+    main .about p {
+        font-size: 16px;
+    }
+}
+
+/* MOBILE PHONES */
+@media screen and (max-width: 744px) {
+    main .about {
+        padding: 45px 40px;
+    }
+
+    main .about h3 {
+        font-size: 13px;
+        letter-spacing: 3px;
+        text-align: center;
+    }
+
+    main .about h1 {
+        font-size: 30px;
+        text-align: center;
+    }
+
+    main .about p {
+        font-size: 16px;
+        line-height: 1.7;
+        text-align: left;
+    }
+}
+
+/* SMALL MOBILE PHONES */
+@media screen and (max-width: 380px) {
+    main .about {
+        padding: 35px 15px;
+    }
+
+    main .about h3 {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+
+    main .about h1 {
+        font-size: 26px;
+    }
+
+    main .about p {
+        font-size: 16px;
+    }
+}

@@ -12,7 +12,7 @@ header nav {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 60px;
+    padding: 20px 100px;
     margin: auto;
 }
 
@@ -56,6 +56,12 @@ header nav .mobile-menu {
     display: none;
 }
 
+/* LARGE TABLETS AND SMALL LAPTOPS */
+@media screen and (max-width: 1024px) {
+    header nav {
+        padding: 20px 60px;
+    }
+}
 
 /* Tablet  and Mobile View */
 @media screen and (max-width: 768px) {
