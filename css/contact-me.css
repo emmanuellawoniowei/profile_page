@@ -1,0 +1,126 @@
+main .contact {
+    padding: 90px 100px;
+    background-color: var(--background);
+}
+
+.contact-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.contact-heading .section-label {
+    color: var(--accent);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 7px;
+    margin-bottom: 20px;
+    margin-top: 15px;
+}
+
+.contact-heading h1 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 15px;
+}
+
+.contact-heading h1 span {
+    color: var(--accent);
+}
+
+.contact-heading p {
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* CONTACT CONTAINER */
+
+.contact-container {
+    max-width: 950px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+    width: 100%;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 35px;
+}
+
+.contact-info h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.contact-detail {
+    margin-bottom: 25px;
+}
+
+.contact-detail h3 {
+    color: var(--accent);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.contact-detail a {
+    color: var(--text);
+    font-size: 14px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: color 0.3s ease;
+}
+
+.contact-detail a:hover {
+    color: var(--accent);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 1024px) {
+    main .contact {
+        padding: 70px 60px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    main .contact {
+        padding: 60px 40px;
+    }
+}
+
+@media screen and (max-width: 744px) {
+    main .contact {
+        padding: 45px 40px;
+    }
+
+    .contact-info {
+        padding: 25px;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    main .contact {
+        padding: 35px 15px;
+    }
+
+    .contact-heading .section-label {
+        font-size: 13px;
+        letter-spacing: 5px;
+    }
+
+    .contact-info {
+        padding: 20px;
+    }
+}
