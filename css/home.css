@@ -206,6 +206,6 @@ main .home .hero-image img {
     }
 
     main .home .hero-image img {
-        height: 280px;
+        height: auto;
     }
 }
